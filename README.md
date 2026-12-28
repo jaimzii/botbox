@@ -1,6 +1,6 @@
 # Botbox
 
-> **What this is:** An agent-managed email system built around approval before anything is sent · **Created:** 2026-12-28 · **Status:** private portfolio extract
+> **What this is:** An agent-managed email system built around approval before anything is sent · **Created:** 2026-12-28 · **Status:** portfolio extract
 
 This is a copy prepared for a portfolio. It is disconnected from live systems and ships with blank or placeholder config.
 
